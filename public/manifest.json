@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "LiteTab",
+  "version": "1.0.0",
+  "description": "极简高对比留白新标签页工作台，支持快捷搜索、自定义网站图标、可拖拽组件与壁纸替换。",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "bookmarks"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}
